@@ -1,0 +1,11 @@
+{
+    "version":  "1.0.0",
+    "tagName":  "v1.0.0",
+    "publishedAtUtc":  "2026-12-16T10:52:37Z",
+    "fileName":  "OmniCopy-v1.0.0-绿色免安装版.zip",
+    "sizeBytes":  50375639,
+    "sha256":  "FCE5DE27E72037CA4BD98DB885A70707E6870FC8ED41DE4D097024FCAD626390",
+    "repositoryUrl":  "https://github.com/AegonVibeCoding/omni",
+    "downloadUrl":  "https://github.com/AegonVibeCoding/omni/releases/download/v1.0.0/OmniCopy-v1.0.0-绿色免安装版.zip",
+    "releaseNotes":  "OmniCopy Pro 极速跨平台双向复制交易终端（支持 ATAS / MT5 / MT4 / Tradovate 零配置智能映射、双向互跟防回环、全链路日志导出与一键在线热更新）"
+}
