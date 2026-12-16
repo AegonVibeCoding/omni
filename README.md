@@ -8,7 +8,7 @@
 
 ## 📥 下载与安装（绿色免安装 · 解压即用）
 
-1. 前往 [**Releases 发布页**](https://github.com/AegonVibeCoding/omni/releases/latest) 下载最新的 **`OmniCopy-v1.0.0-绿色免安装版.zip`**。
+1. 前往 [**Releases 发布页**](https://github.com/AegonVibeCoding/omni/releases/latest) 下载最新的 **`OmniCopy-v1.0.0-win-x64.zip（解压后即 OmniCopy-绿色免安装版）`**。
 2. 将压缩包**完整解压**到任意文件夹（例如桌面或 `D:\OmniCopy`，适用于 64 位 Windows 10 / 11，无需安装任何运行库）。
 3. 双击 **`启动OmniCopy.bat`**，浏览器会自动打开本地控制台：`http://127.0.0.1:18660`。
 
